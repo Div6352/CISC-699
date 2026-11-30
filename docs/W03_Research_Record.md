@@ -1,10 +1,11 @@
-﻿# Week 3 - Research Progress Record
+# Week 3 - Research Progress Record
 
 **Course:** CISC 699 - Capstone II
 **Project:** A2 - Natural-Language Edge Semantics and Deterministic Agent Execution
 **Week:** November 9-15, 2026
 **Work Packages:** WP01, WP02, WP05
-**Status:** Week 3 technical milestones verified; documentation review pending
+
+**Status:** Technical and documentation checks verified; later evaluation decisions are recorded separately.
 
 ## Objective
 Verify the development environment, runtime, model access, safety checks, execution logging, and controlled comparison protocol.
@@ -24,3 +25,7 @@ ChatGPT assisted with terminal guidance and documentation drafting; the research
 
 ## Week 3 Completion Verification - November 13, 2026
 Week 3 technical and documentation milestones were completed and reviewed. Three local Git commits (6a5bcdb, b3947db, a42f4cf) preserve the research baseline, controlled comparison protocol draft, and verification records. The final git status --short check returned no output, confirming a clean working directory. Formal controlled evaluation remains scheduled for Week 9, and the comparison protocol remains subject to independent approval.
+
+## Record reconciliation 2026-11-29
+
+The November 13 completion verification records the completed baseline checks and documentation review. The earlier pending heading is superseded by that verification.

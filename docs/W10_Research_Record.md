@@ -4,7 +4,8 @@
 **Project:** A2 — Natural-Language Edge Semantics and Deterministic Agent Execution  
 **Scheduled week:** January 18–24, 2027  
 **Work packages:** WP09, WP10  
-**Status:** NOT STARTED — planning template; complete only after this week's work
+
+**Status:** Analysis verified and report revisions prepared; final reference verification remains outstanding.
 
 ## Objective and planned work
 Calculate accuracy, consistency, path repeatability, trace completeness, validation outcomes and measurable overhead; inspect errors and limitations; integrate supported claims into report.
@@ -33,3 +34,7 @@ W11: complete and technically review the full draft. **Report linkage:** PENDING
 - Structured target-paraphrase condition interpretation accuracy was 24/30 (80%). The calculation used one benchmark paraphrase per saved observation and excluded the companion reference edge. The six errors were the three repetitions each of IND06 and IND10. This measure covers the condition field, operator, and value. The benchmark supplied the source and target nodes.
 - Across 30 matched observations, mean decision time was 3.60 s for original direct routing, 4.02 s for guidance-aligned direct routing, and 8.45 s for structured-contract routing. Structured contract construction averaged 8.449015 s and deterministic routing averaged approximately 11 microseconds. Contract construction includes two LLM calls per decision. Methods ran sequentially on the same local setup, so the observed timing difference reflects the full methods as implemented.
 - Verified `src/analyze_week09_results.py` by running `python src/analyze_week09_results.py`. The script checked the frozen benchmark fingerprint, matched run IDs, reconciled all 30 planned observations, and reproduced the saved accuracy counts and timing totals for all three methods. No model calls were made.
+
+## Record reconciliation 2026-11-29
+
+The saved analysis script reproduces formal accuracy and timing from the benchmark and observations. Case-level Boolean interpretation failures, condition accuracy, and timing were examined. The revised report incorporates formal results and distinguishes the separate reuse experiment. A comprehensive source-by-source citation verification has not been documented.

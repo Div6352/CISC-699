@@ -4,7 +4,8 @@
 **Project:** A2 — Natural-Language Edge Semantics and Deterministic Agent Execution  
 **Scheduled week:** January 4–10, 2027  
 **Work packages:** WP05, WP07, WP08, WP06  
-**Status:** NOT STARTED — planning template; complete only after this week's work
+
+**Status:** Readiness evidence verified; author label rationale documented; historical gate closure requires reconciliation.
 
 ## Objective and planned work
 Finalize defensible scenarios and expected-route oracle, repetitions, comparability controls, logging fields, metric definitions and rerun/stop rules. Verify integration and component tests.
@@ -56,3 +57,7 @@ The planned evaluation uses three repetitions per case under each of the three m
 - Gate 4 — Pending final protocol freeze. The interruption, structured timeout, and provenance checks passed with simulated inputs. The protocol specifies three repetitions per case per method.
 - Week 9 preparation — Record the Gate 3 decision, freeze the evaluation protocol, and recheck the source revision and Ollama model digest before starting formal runs.
 Expected-route rationale. The benchmark graph determines the route from the test state. tests_passed = True routes to Deploy Code, and False routes to Fix Code. For IND04 and IND08, the wording prohibits deployment and the graph supplies the repair destination. For IND09, the benchmark defines “all checks” as the test suite. These interpretations apply to this benchmark. Independent review or acceptance remains unverified.
+
+## Record reconciliation 2026-11-29
+
+Interruption, structured timeout, and provenance checks passed. The author subsequently accepted the documented benchmark rationale in the project discussion. Formal run provenance identifies source revision 7a75319f793bb26808c5c309a5d38263fcd69618. This retrospective note records that evidence without claiming independent review or reconstructing a missing historical approval.

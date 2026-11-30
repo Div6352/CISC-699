@@ -4,7 +4,8 @@
 **Project:** A2 — Natural-Language Edge Semantics and Deterministic Agent Execution  
 **Scheduled week:** January 11–17, 2027  
 **Work packages:** WP08  
-**Status:** NOT STARTED — planning template; complete only after this week's work
+
+**Status:** COMPLETE - formal evaluation executed and validated.
 
 ## Objective and planned work
 Execute direct-LLM and structured-contract conditions on the frozen scenario set using approved repetitions; log model/configuration, prompts, contracts, decisions, routes, traces, errors and timing where reliable.
@@ -45,4 +46,7 @@ W10: analyze only validated data and integrate findings into report. **Report li
 - Validated formal run `20261114T072805Z-7fea28e98cfa` against frozen protocol commit `7a75319f793bb26808c5c309a5d38263fcd69618`. The manifest, provenance, summary, and observations shared the same run ID. All 30 planned case–repetition groups were present and unique. Recomputed scores matched the frozen benchmark and saved summary.
 - Expected-route accuracy was 15/30 (50%) for original direct routing, 15/30 (50%) for guidance-aligned direct routing, and 24/30 (80%) for structured-contract routing. All three methods were stable on 10/10 cases. The structured method's stable outcomes included two cases that consistently produced no route.
 - Evidence: `docs/comparison_runs/20261114T072805Z-7fea28e98cfa/`. Use the validated observations for the Week 10 analysis of accuracy, repeatability, failure patterns, and timing.
-**Status:** COMPLETE — formal evaluation executed and validated on November 14, 2026.
+
+## Record reconciliation 2026-11-29
+
+Formal run 20261114T072805Z-7fea28e98cfa contains 30 matched observations and 90 method-level decisions. Scores reconcile at 15/30, 15/30, and 24/30. Manifest, provenance, summary, and observations were verified. The early NOT STARTED heading is superseded by the completed evaluation.

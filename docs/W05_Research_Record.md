@@ -3,6 +3,8 @@
 **Started early:** November 13, 2026
 **Scheduled week:** November 30 - December 6, 2026
 
+**Status:** Prototype pilot and baseline readiness verified within the documented Boolean scope.
+
 ## Prototype Status
 Existing natural-language interpretation, semantic contract validation, deterministic routing, graph permission enforcement, and JSON execution tracing components were reused.
 
@@ -23,3 +25,7 @@ The dataset covers ten paraphrases of one Boolean condition. Direct methods use 
 
 ## Pilot Scenario Coverage
 Source review confirmed ten independent natural-language scenarios: five passing-test conditions and five failing-test conditions. All represent variations of one Boolean workflow rule. The existing Ollama integration pilot passed, but the ten-case dataset was not rerun during this Week 5 checkpoint. Coverage of complex conditions and other workflow types remains unverified.
+
+## Record reconciliation 2026-11-29
+
+The record documents a passing integration pilot, implemented comparison methods, scenario coverage, and comparison limitations. Subsequent live rehearsals also passed. Complex conditions and broader workflow coverage remain study limitations.

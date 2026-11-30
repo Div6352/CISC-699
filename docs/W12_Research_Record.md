@@ -4,7 +4,8 @@
 **Project:** A2 — Natural-Language Edge Semantics and Deterministic Agent Execution  
 **Scheduled week:** February 1–7, 2027  
 **Work packages:** WP10, WP11  
-**Status:** NOT STARTED — planning template; complete only after this week's work
+
+**Status:** Technical package and demo verified; final document checks and rehearsal duration require confirmation.
 
 ## Objective and planned work
 Address review actions; check references, tables, figures and terminology; prepare final report, software/evidence manifest, reproduction instructions, slides and rehearsal.
@@ -33,3 +34,7 @@ Changes after rehearsal: __
 Report opened: yes / no / not checked yet
 PowerPoint opened: yes / no / not checked yet
 Software/evidence package opened: yes / no / not checked yet
+
+## Record reconciliation 2026-11-29
+
+The prepared demo passed validation, routing, repeated-decision, trace, and live Ollama integration checks. The latest software ZIP was extracted into a fresh folder and reproduced the formal results. Report, slides, and handoff files were prepared. No measured presentation rehearsal duration was supplied. Final citation verification and final document-format checks remain to be documented.
